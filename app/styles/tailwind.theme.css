@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Tailwind CSS v4 Theme -- Modern Editorial
+   Import after `@import "tailwindcss";` and `./tokens.css`.
+   Version: 1.0.1 | Updated: 18 Dec 2026
+   ========================================================================== */
+
+/* Keep Tailwind `dark:*` utilities aligned with `data-theme="dark"` toggles */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Theme-Reactive Semantic Tokens (Adapt Automatically Across Light, Dark, and Print) */
+@theme inline {
+  --color-canvas: var(--color-bg);
+  --color-card: var(--color-surface);
+  --color-fg: var(--color-text);
+  --color-muted-fg: var(--color-muted);
+  --color-line: var(--color-border);
+  --color-brand: var(--color-primary);
+  --color-brand-hover: var(--color-primary-hover);
+  --color-brand-fg: var(--color-primary-text);
+  --color-highlight: var(--color-accent);
+  --color-highlight-strong: var(--color-accent-strong);
+  --color-tint: var(--color-soft-accent);
+  --color-status-success: var(--color-success);
+  --color-status-warning: var(--color-warning);
+  --color-status-error: var(--color-error);
+  --color-status-info: var(--color-info);
+}
+
+/* Static Named Palette Primitives, Typography, Radii, and Prose Width */
+@theme {
+  /* Light Editorial Palette */
+  --color-paper: #FAF8F5;
+  --color-pure-surface: #FFFFFF;
+  --color-ink: #1C1917;
+  --color-stone: #57534E;
+  --color-hairline: #E4DDD3;
+  --color-forest: #1F4E46;
+  --color-forest-hover: #173B35;
+  --color-ochre: #B45309;
+  --color-ochre-strong: #7C3A06;
+  --color-parchment: #EFEAE2;
+
+  /* Dark Digital Palette */
+  --color-charcoal: #141311;
+  --color-charcoal-surface: #1F1D1A;
+  --color-ivory: #F2EFE9;
+  --color-warm-gray: #A8A29E;
+  --color-charcoal-border: #332F2A;
+  --color-forest-light: #52A396;
+  --color-forest-light-hover: #6CB7AB;
+  --color-deep-pine: #0D1F1C;
+  --color-ochre-light: #E09132;
+  --color-ochre-light-strong: #F0AA4E;
+  --color-parchment-dark: #292520;
+
+  /* Typography */
+  --font-serif: "Newsreader", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+
+  /* Border Radii and Measure */
+  --radius-editorial-sm: 2px;
+  --radius-editorial: 4px;
+  --radius-editorial-lg: 6px;
+  --container-prose: 65ch;
+}
+
+/*
+  Tailwind CSS v3 Equivalent (tailwind.config.js):
+  ------------------------------------------------
+  module.exports = {
+    darkMode: ['selector', '[data-theme="dark"]'],
+    theme: {
+      extend: {
+        colors: {
+          paper: '#FAF8F5',
+          pureSurface: '#FFFFFF',
+          ink: '#1C1917',
+          stone: '#57534E',
+          hairline: '#E4DDD3',
+          charcoal: { DEFAULT: '#141311', surface: '#1F1D1A', border: '#332F2A' },
+          ivory: '#F2EFE9',
+          warmGray: '#A8A29E',
+          forest: {
+            DEFAULT: '#1F4E46',
+            hover: '#173B35',
+            light: '#52A396',
+            lightHover: '#6CB7AB'
+          },
+          deepPine: '#0D1F1C',
+          ochre: {
+            DEFAULT: '#B45309',
+            strong: '#7C3A06',
+            light: '#E09132',
+            lightStrong: '#F0AA4E'
+          },
+          parchment: { DEFAULT: '#EFEAE2', dark: '#292520' },
+          status: {
+            success: { DEFAULT: '#1E6B4B', dark: '#4ABA8A' },
+            warning: { DEFAULT: '#B45309', dark: '#E09132' },
+            error: { DEFAULT: '#B42318', dark: '#F87171' },
+            info: { DEFAULT: '#1D4ED8', dark: '#60A5FA' }
+          }
+        },
+        fontFamily: {
+          serif: ['Newsreader', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
+          sans: ['Inter', 'Segoe UI', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          mono: ['IBM Plex Mono', 'Cascadia Mono', 'Consolas', 'monospace']
+        },
+        borderRadius: {
+          editorialSm: '2px',
+          editorial: '4px',
+          editorialLg: '6px'
+        },
+        maxWidth: {
+          prose: '65ch'
+        }
+      }
+    }
+  };
+*/
